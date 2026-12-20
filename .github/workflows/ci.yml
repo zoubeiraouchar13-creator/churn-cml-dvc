@@ -29,7 +29,7 @@ jobs:
           pip install -r requirements.txt
           pip install "dvc[s3]==3.63.0" "pathspec<1"
       - name: DVC pull (restaurer data/ et models/ depuis B2)
-          run: dvc pull -v
+        run: dvc pull -v
       - name: Train / Evaluate
         run: python script.py
       - name: Versionner les artefacts (dvc add + commit des .dvc)
